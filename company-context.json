@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T19:10:57.441861+00:00",
+  "generatedAt": "2026-12-05T18:48:16.814312+00:00",
   "methodology": "Official public sources only. Management signals are short source excerpts, not AI-generated causal conclusions. Internal plans, consensus and stock prices remain unavailable.",
   "macro": {
     "treasury": {
@@ -896,6 +896,12 @@
       "submissionsUrl": "https://data.sec.gov/submissions/CIK0001018724.json",
       "recentFilings": [
         {
+          "form": "8-K",
+          "filed": "2026-12-04",
+          "description": "FORM 8-K",
+          "url": "https://www.sec.gov/Archives/edgar/data/1018724/000110465926134848/tm2631152d1_8k.htm"
+        },
+        {
           "form": "10-Q",
           "filed": "2026-10-30",
           "description": "10-Q",
@@ -936,12 +942,6 @@
           "filed": "2026-07-09",
           "description": "FORM 8-K",
           "url": "https://www.sec.gov/Archives/edgar/data/1018724/000110465926082293/tm2619352d4_8k.htm"
-        },
-        {
-          "form": "8-K",
-          "filed": "2026-06-12",
-          "description": "FORM 8-K",
-          "url": "https://www.sec.gov/Archives/edgar/data/1018724/000110465926073562/tm2613616d5_8k.htm"
         }
       ],
       "documents": [
