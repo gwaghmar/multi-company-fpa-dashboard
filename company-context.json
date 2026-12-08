@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-07T23:51:30.368499+00:00",
+  "generatedAt": "2026-12-08T21:57:28.494209+00:00",
   "methodology": "Official public sources only. Management signals are short source excerpts, not AI-generated causal conclusions. Internal plans, consensus and stock prices remain unavailable.",
   "macro": {
     "treasury": {
       "status": "connected",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "threeMonth": "4.37",
-      "twoYear": "4.79",
+      "twoYear": "4.83",
       "tenYear": "5.01",
-      "thirtyYear": "5.37",
+      "thirtyYear": "5.38",
       "unit": "%",
       "source": "U.S. Treasury",
       "sourceUrl": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2026"
@@ -29,12 +29,12 @@
     },
     "fx": {
       "status": "connected",
-      "asOf": "2026-12-07",
+      "asOf": "2026-12-08",
       "ratesPerEuro": {
-        "CNY": 7.2423,
-        "GBP": 0.8367,
-        "JPY": 174.31,
-        "USD": 1.0865
+        "CNY": 7.2381,
+        "GBP": 0.8349,
+        "JPY": 174.25,
+        "USD": 1.0846
       },
       "source": "European Central Bank",
       "sourceUrl": "https://data-api.ecb.europa.eu/service/data/EXR/D.USD+GBP+JPY+CNY.EUR.SP00.A?format=csvdata&lastNObservations=1"
@@ -1133,6 +1133,12 @@
       "recentFilings": [
         {
           "form": "8-K",
+          "filed": "2026-12-08",
+          "description": "8-K",
+          "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026077948/meta-20261203.htm"
+        },
+        {
+          "form": "8-K",
           "filed": "2026-11-23",
           "description": "8-K",
           "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026075541/meta-20261118.htm"
@@ -1172,12 +1178,6 @@
           "filed": "2026-07-30",
           "description": "10-Q",
           "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026050705/meta-20260630.htm"
-        },
-        {
-          "form": "8-K",
-          "filed": "2026-07-29",
-          "description": "8-K",
-          "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026050596/meta-20260729.htm"
         }
       ],
       "documents": [
@@ -1369,6 +1369,12 @@
       "recentFilings": [
         {
           "form": "8-K",
+          "filed": "2026-12-08",
+          "description": "8-K",
+          "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000223/amd-20261202.htm"
+        },
+        {
+          "form": "8-K",
           "filed": "2026-11-20",
           "description": "8-K",
           "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000218/amd-20261118.htm"
@@ -1408,12 +1414,6 @@
           "filed": "2026-08-05",
           "description": "10-Q",
           "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000123/amd-20260627.htm"
-        },
-        {
-          "form": "8-K",
-          "filed": "2026-08-04",
-          "description": "8-K",
-          "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000121/amd-20260804.htm"
         }
       ],
       "documents": [
