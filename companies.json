@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T21:57:25.182011+00:00",
+  "generatedAt": "2026-12-10T00:56:29.605172+00:00",
   "units": "USD millions",
   "vintage": "as originally filed, earliest filing wins; later changes to a prior-period figure are listed under restatements and are not applied to the values shown",
   "methodology": "As originally filed, one primary XBRL tag per metric per company; a renamed tag may fill only spans the primary never filed, after an identical-value bridge check (metricTagFallbacks). Income-statement quarters are filed three-month facts; cash-flow quarters are differences between filed fiscal year-to-date facts; fiscal Q4 is the filed annual fact minus the first three quarters. Total debt is current plus noncurrent carrying value from the balance sheet. Derived values are listed in derivedMetrics.",
@@ -1394,91 +1394,6 @@
       "unmappedMetrics": {},
       "periods": [
         {
-          "label": "Q4 FY25",
-          "periodEnd": "2025-01-26",
-          "metrics": {
-            "revenue": 39331.0,
-            "costOfRevenue": 10609.0,
-            "grossProfit": 28722.0,
-            "operatingIncome": 24033.0,
-            "netIncome": 22091.0,
-            "rd": 3714.0,
-            "sellingGeneralAdministrative": 975.0,
-            "interestExpense": 61.0,
-            "incomeTaxExpense": 3126.0,
-            "operatingCashFlow": 16629.0,
-            "capex": 1077.0,
-            "repurchases": 7811.0,
-            "dividends": 245.0,
-            "shareBasedCompensation": 1321.0,
-            "depreciationAmortization": 543.0,
-            "acquisitions": 542.0,
-            "freeCashFlow": 15552.0,
-            "cash": 8589.0,
-            "shortTermInvestments": 34621.0,
-            "accountsReceivable": 23065.0,
-            "accountsPayable": 6310.0,
-            "currentAssets": 80126.0,
-            "currentLiabilities": 18047.0,
-            "totalAssets": 111601.0,
-            "totalLiabilities": 32274.0,
-            "inventory": 10080.0,
-            "goodwill": 5188.0,
-            "propertyPlantEquipment": 6283.0,
-            "deferredRevenueCurrent": 837.0,
-            "marketableSecuritiesNoncurrent": null,
-            "debtCurrent": 0.0,
-            "debtNoncurrent": 8463.0,
-            "totalDebt": 8463.0
-          },
-          "fiscalYtdMetrics": {
-            "revenue": 130497.0,
-            "costOfRevenue": 32639.0,
-            "grossProfit": 97858.0,
-            "operatingIncome": 81453.0,
-            "netIncome": 72880.0,
-            "rd": 12914.0,
-            "sellingGeneralAdministrative": 3491.0,
-            "interestExpense": 247.0,
-            "incomeTaxExpense": 11146.0,
-            "operatingCashFlow": 64089.0,
-            "capex": 3236.0,
-            "repurchases": 33706.0,
-            "dividends": 834.0,
-            "shareBasedCompensation": 4737.0,
-            "depreciationAmortization": 1864.0,
-            "acquisitions": 1007.0,
-            "freeCashFlow": 60853.0
-          },
-          "derivedMetrics": [
-            "acquisitions",
-            "capex",
-            "costOfRevenue",
-            "depreciationAmortization",
-            "dividends",
-            "freeCashFlow",
-            "grossProfit",
-            "incomeTaxExpense",
-            "interestExpense",
-            "netIncome",
-            "operatingCashFlow",
-            "operatingIncome",
-            "rd",
-            "repurchases",
-            "revenue",
-            "sellingGeneralAdministrative",
-            "shareBasedCompensation",
-            "totalDebt"
-          ],
-          "source": {
-            "form": "10-K",
-            "filed": "2025-02-26",
-            "firstFiled": "2025-02-26",
-            "accession": "0001045810-25-000023",
-            "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000023/"
-          }
-        },
-        {
           "label": "Q1 FY26",
           "periodEnd": "2025-04-27",
           "metrics": {
@@ -1925,14 +1840,86 @@
             "accession": "0001045810-26-000075",
             "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/"
           }
+        },
+        {
+          "label": "Q3 FY27",
+          "periodEnd": "2026-10-25",
+          "metrics": {
+            "revenue": 115844.0,
+            "costOfRevenue": 29168.0,
+            "grossProfit": 86676.0,
+            "operatingIncome": 77520.0,
+            "netIncome": 65287.0,
+            "rd": 7454.0,
+            "sellingGeneralAdministrative": 1702.0,
+            "interestExpense": 399.0,
+            "incomeTaxExpense": 13730.0,
+            "operatingCashFlow": 48254.0,
+            "capex": 4422.0,
+            "repurchases": 22122.0,
+            "dividends": 6026.0,
+            "shareBasedCompensation": 2088.0,
+            "depreciationAmortization": 1254.0,
+            "acquisitions": 2733.0,
+            "freeCashFlow": 43832.0,
+            "cash": 29089.0,
+            "shortTermInvestments": null,
+            "accountsReceivable": 81033.0,
+            "accountsPayable": 21074.0,
+            "currentAssets": 221994.0,
+            "currentLiabilities": 54361.0,
+            "totalAssets": 372188.0,
+            "totalLiabilities": 105522.0,
+            "inventory": 39724.0,
+            "goodwill": 26451.0,
+            "propertyPlantEquipment": 19227.0,
+            "deferredRevenueCurrent": 2738.0,
+            "marketableSecuritiesNoncurrent": null,
+            "debtCurrent": 0.0,
+            "debtNoncurrent": 32371.0,
+            "totalDebt": 32371.0
+          },
+          "fiscalYtdMetrics": {
+            "revenue": 293681.0,
+            "costOfRevenue": 73705.0,
+            "grossProfit": 219976.0,
+            "operatingIncome": 194791.0,
+            "netIncome": 183297.0,
+            "rd": 20829.0,
+            "sellingGeneralAdministrative": 4356.0,
+            "interestExpense": 728.0,
+            "incomeTaxExpense": 37130.0,
+            "operatingCashFlow": 122675.0,
+            "capex": 8856.0,
+            "repurchases": 61166.0,
+            "dividends": 12316.0,
+            "shareBasedCompensation": 6042.0,
+            "depreciationAmortization": 3378.0,
+            "acquisitions": 3031.0,
+            "freeCashFlow": 113819.0
+          },
+          "derivedMetrics": [
+            "acquisitions",
+            "capex",
+            "depreciationAmortization",
+            "dividends",
+            "freeCashFlow",
+            "operatingCashFlow",
+            "repurchases",
+            "shareBasedCompensation",
+            "totalDebt"
+          ],
+          "source": {
+            "form": "10-Q",
+            "filed": "2026-12-09",
+            "firstFiled": "2026-12-09",
+            "accession": "0001045810-26-000101",
+            "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/"
+          }
         }
       ],
       "restatements": [],
       "restatementWindow": [
-        {
-          "label": "Q3 FY24",
-          "periodEnd": "2023-10-29"
-        },
         {
           "label": "Q4 FY24",
           "periodEnd": "2024-01-28"
@@ -1976,6 +1963,10 @@
         {
           "label": "Q2 FY27",
           "periodEnd": "2026-07-26"
+        },
+        {
+          "label": "Q3 FY27",
+          "periodEnd": "2026-10-25"
         }
       ]
     },

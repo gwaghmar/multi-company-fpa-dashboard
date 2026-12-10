@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-08T21:57:28.494209+00:00",
+  "generatedAt": "2026-12-10T00:56:36.726894+00:00",
   "methodology": "Official public sources only. Management signals are short source excerpts, not AI-generated causal conclusions. Internal plans, consensus and stock prices remain unavailable.",
   "macro": {
     "treasury": {
       "status": "connected",
-      "date": "2026-12-08",
-      "threeMonth": "4.37",
-      "twoYear": "4.83",
-      "tenYear": "5.01",
-      "thirtyYear": "5.38",
+      "date": "2026-12-09",
+      "threeMonth": "4.38",
+      "twoYear": "4.78",
+      "tenYear": "4.92",
+      "thirtyYear": "5.31",
       "unit": "%",
       "source": "U.S. Treasury",
       "sourceUrl": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2026"
@@ -29,12 +29,12 @@
     },
     "fx": {
       "status": "connected",
-      "asOf": "2026-12-08",
+      "asOf": "2026-12-09",
       "ratesPerEuro": {
-        "CNY": 7.2381,
-        "GBP": 0.8349,
-        "JPY": 174.25,
-        "USD": 1.0846
+        "CNY": 7.2617,
+        "GBP": 0.8339,
+        "JPY": 175.38,
+        "USD": 1.088
       },
       "source": "European Central Bank",
       "sourceUrl": "https://data-api.ecb.europa.eu/service/data/EXR/D.USD+GBP+JPY+CNY.EUR.SP00.A?format=csvdata&lastNObservations=1"
@@ -464,6 +464,18 @@
       "submissionsUrl": "https://data.sec.gov/submissions/CIK0001045810.json",
       "recentFilings": [
         {
+          "form": "10-Q",
+          "filed": "2026-12-09",
+          "description": "10-Q",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm"
+        },
+        {
+          "form": "8-K",
+          "filed": "2026-12-09",
+          "description": "8-K",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/nvda-20261207.htm"
+        },
+        {
           "form": "8-K",
           "filed": "2026-11-23",
           "description": "8-K",
@@ -498,18 +510,6 @@
           "filed": "2026-08-26",
           "description": "8-K",
           "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000073/nvda-20260826.htm"
-        },
-        {
-          "form": "8-K",
-          "filed": "2026-08-17",
-          "description": "8-K",
-          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000069/nvda-20260817.htm"
-        },
-        {
-          "form": "8-K",
-          "filed": "2026-07-02",
-          "description": "8-K",
-          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000060/nvda-20260628.htm"
         }
       ],
       "documents": [
@@ -528,8 +528,8 @@
         {
           "title": "Latest 10-Q narrative",
           "sourceType": "SEC filing narrative",
-          "filed": "2026-08-26",
-          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm"
+          "filed": "2026-12-09",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm"
         }
       ],
       "managementSignals": [
@@ -564,6 +564,22 @@
           "sourceType": "SEC 8-K exhibit",
           "filed": "2026-11-17",
           "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27cfocommentary.htm"
+        },
+        {
+          "category": "Guidance",
+          "text": "In general, our new products or previously sold products may be resold online or on the unauthorized \u201cgray market,\u201d which also makes demand forecasting\u2026",
+          "sourceTitle": "Latest 10-Q narrative",
+          "sourceType": "SEC filing narrative",
+          "filed": "2026-12-09",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm"
+        },
+        {
+          "category": "Workforce",
+          "text": "The goodwill, which is primarily tax deductible, is attributable to the assembled workforce and future development of the licensed technology.",
+          "sourceTitle": "Latest 10-Q narrative",
+          "sourceType": "SEC filing narrative",
+          "filed": "2026-12-09",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm"
         }
       ],
       "guidance": {
@@ -685,6 +701,12 @@
       "recentFilings": [
         {
           "form": "8-K",
+          "filed": "2026-12-09",
+          "description": "8-K",
+          "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526492053/d189247d8k.htm"
+        },
+        {
+          "form": "8-K",
           "filed": "2026-11-05",
           "description": "8-K",
           "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526448357/d177209d8k.htm"
@@ -724,12 +746,6 @@
           "filed": "2026-07-29",
           "description": "10-K",
           "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/msft-20260630.htm"
-        },
-        {
-          "form": "8-K",
-          "filed": "2026-07-29",
-          "description": "8-K",
-          "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526323632/msft-20260729.htm"
         }
       ],
       "documents": [
@@ -1605,6 +1621,12 @@
       "recentFilings": [
         {
           "form": "8-K",
+          "filed": "2026-12-09",
+          "description": "8-K",
+          "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-20261209.htm"
+        },
+        {
+          "form": "8-K",
           "filed": "2026-10-27",
           "description": "8-K",
           "url": "https://www.sec.gov/Archives/edgar/data/1730168/000119312526434271/d148323d8k.htm"
@@ -1644,20 +1666,14 @@
           "filed": "2026-06-09",
           "description": "10-Q",
           "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000054/avgo-20260503.htm"
-        },
-        {
-          "form": "8-K",
-          "filed": "2026-06-03",
-          "description": "8-K",
-          "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000051/avgo-20260603.htm"
         }
       ],
       "documents": [
         {
           "title": "Earnings release exhibit",
           "sourceType": "SEC 8-K exhibit",
-          "filed": "2026-09-02",
-          "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000076/avgo-08022026x8kxex99.htm"
+          "filed": "2026-12-09",
+          "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm"
         },
         {
           "title": "Latest 10-Q narrative",
@@ -1669,35 +1685,43 @@
       "managementSignals": [
         {
           "category": "Guidance",
-          "text": "\u2022Fourth quarter fiscal year 2026 revenue guidance of approximately $34.8 billion, an increase of 93 percent from the prior year period.",
+          "text": "\u2022First quarter fiscal year 2027 revenue guidance of approximately $38.7 billion, an increase of 100 percent from the prior year period.",
           "sourceTitle": "Earnings release exhibit",
           "sourceType": "SEC 8-K exhibit",
-          "filed": "2026-09-02",
-          "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000076/avgo-08022026x8kxex99.htm"
+          "filed": "2026-12-09",
+          "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm"
         },
         {
           "category": "Demand and revenue",
-          "text": "\u2022Revenue of $29.6 billion for the third quarter, up 86 percent from the prior year period.",
+          "text": "\u2022Revenue of $35.4 billion for the fourth quarter, up 97 percent from the prior year period.",
           "sourceTitle": "Earnings release exhibit",
           "sourceType": "SEC 8-K exhibit",
-          "filed": "2026-09-02",
-          "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000076/avgo-08022026x8kxex99.htm"
+          "filed": "2026-12-09",
+          "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm"
         },
         {
           "category": "Margin and cost",
-          "text": "\u201cQ4 consolidated revenue growth is forecasted to increase 93% year-over-year to $34.8 billion, and we expect to maintain our non-GAAP operating margin at 66%,\u2026",
+          "text": "\u201cWe expect Q1 2027 consolidated revenue of $38.7 billion, an increase of 100% year-over-year, and we expect to maintain our non-GAAP operating margin at\u2026",
           "sourceTitle": "Earnings release exhibit",
           "sourceType": "SEC 8-K exhibit",
-          "filed": "2026-09-02",
-          "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000076/avgo-08022026x8kxex99.htm"
+          "filed": "2026-12-09",
+          "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm"
         },
         {
           "category": "Investment",
-          "text": "\u2022Cash from operations of $14.2 billion for the third quarter, less capital expenditures of $0.5 billion, resulted in $13.7 billion of free cash flow,\u2026",
+          "text": "\u2022Cash from operations of $14.3 billion for the fourth quarter, less capital expenditures of $0.9 billion, resulted in $13.3 billion of free cash flow,\u2026",
           "sourceTitle": "Earnings release exhibit",
           "sourceType": "SEC 8-K exhibit",
-          "filed": "2026-09-02",
-          "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000076/avgo-08022026x8kxex99.htm"
+          "filed": "2026-12-09",
+          "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm"
+        },
+        {
+          "category": "Risk and supply",
+          "text": "The timing and amount of shares repurchased will depend on the stock price, business and market conditions, corporate and regulatory requirements, alternative investment opportunities,\u2026",
+          "sourceTitle": "Earnings release exhibit",
+          "sourceType": "SEC 8-K exhibit",
+          "filed": "2026-12-09",
+          "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm"
         },
         {
           "category": "Workforce",
@@ -1706,20 +1730,12 @@
           "sourceType": "SEC filing narrative",
           "filed": "2026-09-10",
           "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000080/avgo-20260802.htm"
-        },
-        {
-          "category": "Risk and supply",
-          "text": "Due to the inherent uncertainty with respect to the timing of future cash outflows associated with our unrecognized tax benefits as of August 2,\u2026",
-          "sourceTitle": "Latest 10-Q narrative",
-          "sourceType": "SEC filing narrative",
-          "filed": "2026-09-10",
-          "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000080/avgo-20260802.htm"
         }
       ],
       "guidance": {
-        "text": "Fourth quarter fiscal year 2026 revenue guidance of approximately $34.8 billion, an increase of 93 percent from the prior year period.",
-        "filed": "2026-09-02",
-        "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000076/avgo-08022026x8kxex99.htm",
+        "text": "First quarter fiscal year 2027 revenue guidance of approximately $38.7 billion, an increase of 100 percent from the prior year period.",
+        "filed": "2026-12-09",
+        "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm",
         "sourceTitle": "Earnings release exhibit"
       },
       "annualReport": {
@@ -1817,6 +1833,12 @@
           "text": "Fourth quarter fiscal year 2026 revenue guidance of approximately $34.8 billion, an increase of 93 percent from the prior year period.",
           "filed": "2026-09-02",
           "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000076/avgo-08022026x8kxex99.htm",
+          "sourceTitle": "Earnings release exhibit"
+        },
+        {
+          "text": "First quarter fiscal year 2027 revenue guidance of approximately $38.7 billion, an increase of 100 percent from the prior year period.",
+          "filed": "2026-12-09",
+          "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm",
           "sourceTitle": "Earnings release exhibit"
         }
       ]
