@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-14T01:57:27.890515+00:00",
+  "generatedAt": "2026-12-15T07:42:56.295755+00:00",
   "methodology": "Official public sources only. Management signals are short source excerpts, not AI-generated causal conclusions. Internal plans, consensus and stock prices remain unavailable.",
   "macro": {
     "treasury": {
       "status": "connected",
-      "date": "2026-12-11",
-      "threeMonth": "4.37",
-      "twoYear": "4.74",
-      "tenYear": "4.88",
-      "thirtyYear": "5.26",
+      "date": "2026-12-14",
+      "threeMonth": "4.39",
+      "twoYear": "4.72",
+      "tenYear": "4.86",
+      "thirtyYear": "5.24",
       "unit": "%",
       "source": "U.S. Treasury",
       "sourceUrl": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2026"
@@ -29,12 +29,12 @@
     },
     "fx": {
       "status": "connected",
-      "asOf": "2026-12-11",
+      "asOf": "2026-12-14",
       "ratesPerEuro": {
-        "CNY": 7.2284,
-        "GBP": 0.83505,
-        "JPY": 174.42,
-        "USD": 1.082
+        "CNY": 7.1966,
+        "GBP": 0.83538,
+        "JPY": 174.07,
+        "USD": 1.0754
       },
       "source": "European Central Bank",
       "sourceUrl": "https://data-api.ecb.europa.eu/service/data/EXR/D.USD+GBP+JPY+CNY.EUR.SP00.A?format=csvdata&lastNObservations=1"
@@ -1851,6 +1851,12 @@
       "recentFilings": [
         {
           "form": "8-K",
+          "filed": "2026-12-14",
+          "description": "8-K",
+          "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-20261214.htm"
+        },
+        {
+          "form": "8-K",
           "filed": "2026-11-20",
           "description": "8-K",
           "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526470351/orcl-20261118.htm"
@@ -1890,20 +1896,14 @@
           "filed": "2026-06-22",
           "description": "10-K",
           "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526277521/orcl-20260531.htm"
-        },
-        {
-          "form": "8-K",
-          "filed": "2026-06-10",
-          "description": "8-K",
-          "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526265848/orcl-20260610.htm"
         }
       ],
       "documents": [
         {
           "title": "Earnings release exhibit",
           "sourceType": "SEC 8-K exhibit",
-          "filed": "2026-09-10",
-          "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526387905/orcl-ex99_1.htm"
+          "filed": "2026-12-14",
+          "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm"
         },
         {
           "title": "Latest 10-Q narrative",
@@ -1915,49 +1915,49 @@
       "managementSignals": [
         {
           "category": "Guidance",
-          "text": "Oracle is providing the following forward-looking guidance for Q2 FY 2027.",
+          "text": "Oracle announces Strong Q2 Results, beating revenue guidance by nearly $1 billion.",
           "sourceTitle": "Earnings release exhibit",
           "sourceType": "SEC 8-K exhibit",
-          "filed": "2026-09-10",
-          "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526387905/orcl-ex99_1.htm"
+          "filed": "2026-12-14",
+          "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm"
         },
         {
           "category": "Demand and revenue",
-          "text": "Oracle Announces Q1 Results Driven by Triple Digit Growth in Cloud Infrastructure Revenues.",
+          "text": "Oracle announces Strong Q2 Results, beating revenue guidance by nearly $1 billion.",
           "sourceTitle": "Earnings release exhibit",
           "sourceType": "SEC 8-K exhibit",
-          "filed": "2026-09-10",
-          "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526387905/orcl-ex99_1.htm"
+          "filed": "2026-12-14",
+          "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm"
         },
         {
           "category": "Margin and cost",
-          "text": "Movements in international currencies relative to the United States dollar during the three months ended August 31, 2026 compared with the corresponding prior year\u2026",
+          "text": "Movements in international currencies relative to the United States dollar during the three months ended November 30, 2026 compared with the corresponding prior year\u2026",
           "sourceTitle": "Earnings release exhibit",
           "sourceType": "SEC 8-K exhibit",
-          "filed": "2026-09-10",
-          "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526387905/orcl-ex99_1.htm"
+          "filed": "2026-12-14",
+          "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm"
         },
         {
           "category": "Investment",
-          "text": "Oracle Announces Q1 Results Driven by Triple Digit Growth in Cloud Infrastructure Revenues.",
+          "text": "\u2022 New Cloud Infrastructure contracts totaling $42 billion signed with Google, Meta and other customers during the quarter.",
           "sourceTitle": "Earnings release exhibit",
           "sourceType": "SEC 8-K exhibit",
-          "filed": "2026-09-10",
-          "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526387905/orcl-ex99_1.htm"
+          "filed": "2026-12-14",
+          "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm"
         },
         {
           "category": "Risk and supply",
-          "text": "Customer demand for AI Cloud Training and Inferencing Services continues to grow faster than supply.",
+          "text": "We use third-party manufacturing partners to produce most of our cloud infrastructure assets and in some cases supply them with components purchased directly from\u2026",
           "sourceTitle": "Earnings release exhibit",
           "sourceType": "SEC 8-K exhibit",
-          "filed": "2026-09-10",
-          "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526387905/orcl-ex99_1.htm"
+          "filed": "2026-12-14",
+          "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm"
         }
       ],
       "guidance": {
-        "text": "For fiscal year 2027, we now expect total revenue to be at least $90 billion, and non-GAAP EPS to be at $8.10.",
-        "filed": "2026-09-10",
-        "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526387905/orcl-ex99_1.htm",
+        "text": "Oracle announces Strong Q2 Results, beating revenue guidance by nearly $1 billion.",
+        "filed": "2026-12-14",
+        "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm",
         "sourceTitle": "Earnings release exhibit"
       },
       "annualReport": {
@@ -2055,6 +2055,12 @@
           "text": "For fiscal year 2027, we now expect total revenue to be at least $90 billion, and non-GAAP EPS to be at $8.10.",
           "filed": "2026-09-10",
           "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526387905/orcl-ex99_1.htm",
+          "sourceTitle": "Earnings release exhibit"
+        },
+        {
+          "text": "Oracle announces Strong Q2 Results, beating revenue guidance by nearly $1 billion.",
+          "filed": "2026-12-14",
+          "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm",
           "sourceTitle": "Earnings release exhibit"
         }
       ]
