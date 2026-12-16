@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-15T07:42:56.295755+00:00",
+  "generatedAt": "2026-12-16T04:46:13.198836+00:00",
   "methodology": "Official public sources only. Management signals are short source excerpts, not AI-generated causal conclusions. Internal plans, consensus and stock prices remain unavailable.",
   "macro": {
     "treasury": {
       "status": "connected",
-      "date": "2026-12-14",
+      "date": "2026-12-15",
       "threeMonth": "4.39",
-      "twoYear": "4.72",
-      "tenYear": "4.86",
+      "twoYear": "4.67",
+      "tenYear": "4.84",
       "thirtyYear": "5.24",
       "unit": "%",
       "source": "U.S. Treasury",
@@ -29,12 +29,12 @@
     },
     "fx": {
       "status": "connected",
-      "asOf": "2026-12-14",
+      "asOf": "2026-12-15",
       "ratesPerEuro": {
-        "CNY": 7.1966,
-        "GBP": 0.83538,
-        "JPY": 174.07,
-        "USD": 1.0754
+        "CNY": 7.1896,
+        "GBP": 0.83685,
+        "JPY": 173.92,
+        "USD": 1.0733
       },
       "source": "European Central Bank",
       "sourceUrl": "https://data-api.ecb.europa.eu/service/data/EXR/D.USD+GBP+JPY+CNY.EUR.SP00.A?format=csvdata&lastNObservations=1"
@@ -1850,6 +1850,12 @@
       "submissionsUrl": "https://data.sec.gov/submissions/CIK0001341439.json",
       "recentFilings": [
         {
+          "form": "10-Q",
+          "filed": "2026-12-15",
+          "description": "10-Q",
+          "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm"
+        },
+        {
           "form": "8-K",
           "filed": "2026-12-14",
           "description": "8-K",
@@ -1890,12 +1896,6 @@
           "filed": "2026-09-10",
           "description": "8-K",
           "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526387905/orcl-20260910.htm"
-        },
-        {
-          "form": "10-K",
-          "filed": "2026-06-22",
-          "description": "10-K",
-          "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526277521/orcl-20260531.htm"
         }
       ],
       "documents": [
@@ -1908,8 +1908,8 @@
         {
           "title": "Latest 10-Q narrative",
           "sourceType": "SEC filing narrative",
-          "filed": "2026-09-11",
-          "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526389274/orcl-20260831.htm"
+          "filed": "2026-12-15",
+          "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm"
         }
       ],
       "managementSignals": [
