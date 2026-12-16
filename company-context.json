@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T04:46:13.198836+00:00",
+  "generatedAt": "2026-12-16T19:56:16.470717+00:00",
   "methodology": "Official public sources only. Management signals are short source excerpts, not AI-generated causal conclusions. Internal plans, consensus and stock prices remain unavailable.",
   "macro": {
     "treasury": {
@@ -29,12 +29,12 @@
     },
     "fx": {
       "status": "connected",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-16",
       "ratesPerEuro": {
-        "CNY": 7.1896,
-        "GBP": 0.83685,
-        "JPY": 173.92,
-        "USD": 1.0733
+        "CNY": 7.1843,
+        "GBP": 0.83885,
+        "JPY": 173.42,
+        "USD": 1.0704
       },
       "source": "European Central Bank",
       "sourceUrl": "https://data-api.ecb.europa.eu/service/data/EXR/D.USD+GBP+JPY+CNY.EUR.SP00.A?format=csvdata&lastNObservations=1"
