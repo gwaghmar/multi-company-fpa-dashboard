@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T19:56:12.061682+00:00",
+  "generatedAt": "2026-12-17T16:39:03.772937+00:00",
   "units": "USD millions",
   "vintage": "as originally filed, earliest filing wins; later changes to a prior-period figure are listed under restatements and are not applied to the values shown",
   "methodology": "As originally filed, one primary XBRL tag per metric per company; a renamed tag may fill only spans the primary never filed, after an identical-value bridge check (metricTagFallbacks). Income-statement quarters are filed three-month facts; cash-flow quarters are differences between filed fiscal year-to-date facts; fiscal Q4 is the filed annual fact minus the first three quarters. Total debt is current plus noncurrent carrying value from the balance sheet. Derived values are listed in derivedMetrics.",
@@ -4680,81 +4680,21 @@
               "form": "10-K",
               "filed": "2025-12-18",
               "accession": "0001730168-25-000121"
+            },
+            {
+              "tag": "InterestExpenseNonoperating",
+              "start": "2025-11-03",
+              "end": "2026-11-01",
+              "value": 3005.0,
+              "form": "10-K",
+              "filed": "2026-12-16",
+              "accession": "0001730168-26-000094"
             }
           ]
         }
       },
       "unmappedMetrics": {},
       "periods": [
-        {
-          "label": "Q1 FY25",
-          "periodEnd": "2025-02-02",
-          "metrics": {
-            "revenue": 14916.0,
-            "costOfRevenue": 4771.0,
-            "grossProfit": 10145.0,
-            "operatingIncome": 6260.0,
-            "netIncome": 5503.0,
-            "rd": 2253.0,
-            "sellingGeneralAdministrative": 949.0,
-            "interestExpense": 873.0,
-            "incomeTaxExpense": -13.0,
-            "operatingCashFlow": 6113.0,
-            "capex": 100.0,
-            "repurchases": 0.0,
-            "dividends": 2774.0,
-            "shareBasedCompensation": 1280.0,
-            "depreciationAmortization": 142.0,
-            "acquisitions": 0.0,
-            "freeCashFlow": 6013.0,
-            "cash": 9307.0,
-            "shortTermInvestments": null,
-            "accountsReceivable": 4955.0,
-            "accountsPayable": 1905.0,
-            "currentAssets": 20990.0,
-            "currentLiabilities": 20910.0,
-            "totalAssets": 165358.0,
-            "totalLiabilities": 95569.0,
-            "inventory": 1908.0,
-            "goodwill": 97871.0,
-            "propertyPlantEquipment": 2465.0,
-            "deferredRevenueCurrent": 9908.0,
-            "marketableSecuritiesNoncurrent": null,
-            "debtCurrent": 5653.0,
-            "debtNoncurrent": 60926.0,
-            "totalDebt": 66579.0
-          },
-          "fiscalYtdMetrics": {
-            "revenue": 14916.0,
-            "costOfRevenue": 4771.0,
-            "grossProfit": 10145.0,
-            "operatingIncome": 6260.0,
-            "netIncome": 5503.0,
-            "rd": 2253.0,
-            "sellingGeneralAdministrative": 949.0,
-            "interestExpense": 873.0,
-            "incomeTaxExpense": -13.0,
-            "operatingCashFlow": 6113.0,
-            "capex": 100.0,
-            "repurchases": 0.0,
-            "dividends": 2774.0,
-            "shareBasedCompensation": 1280.0,
-            "depreciationAmortization": 142.0,
-            "acquisitions": 0.0,
-            "freeCashFlow": 6013.0
-          },
-          "derivedMetrics": [
-            "freeCashFlow",
-            "totalDebt"
-          ],
-          "source": {
-            "form": "10-Q",
-            "filed": "2025-03-12",
-            "firstFiled": "2025-03-12",
-            "accession": "0001730168-25-000021",
-            "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016825000021/"
-          }
-        },
         {
           "label": "Q2 FY25",
           "periodEnd": "2025-05-04",
@@ -5204,14 +5144,94 @@
             "accession": "0001730168-26-000080",
             "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000080/"
           }
+        },
+        {
+          "label": "Q4 FY26",
+          "periodEnd": "2026-11-01",
+          "metrics": {
+            "revenue": 35442.0,
+            "costOfRevenue": 11457.0,
+            "grossProfit": 23985.0,
+            "operatingIncome": 19436.0,
+            "netIncome": 15719.0,
+            "rd": 2971.0,
+            "sellingGeneralAdministrative": 1023.0,
+            "interestExpense": 650.0,
+            "incomeTaxExpense": 2936.0,
+            "operatingCashFlow": 14289.0,
+            "capex": 945.0,
+            "repurchases": 0.0,
+            "dividends": 3109.0,
+            "shareBasedCompensation": 2041.0,
+            "depreciationAmortization": 185.0,
+            "acquisitions": null,
+            "freeCashFlow": 13344.0,
+            "cash": 28624.0,
+            "shortTermInvestments": null,
+            "accountsReceivable": 19910.0,
+            "accountsPayable": 6243.0,
+            "currentAssets": 67048.0,
+            "currentLiabilities": 22832.0,
+            "totalAssets": 203203.0,
+            "totalLiabilities": 90715.0,
+            "inventory": 5733.0,
+            "goodwill": 97995.0,
+            "propertyPlantEquipment": 3908.0,
+            "deferredRevenueCurrent": 9749.0,
+            "marketableSecuritiesNoncurrent": null,
+            "debtCurrent": 0.0,
+            "debtNoncurrent": 57223.0,
+            "totalDebt": 57223.0
+          },
+          "fiscalYtdMetrics": {
+            "revenue": 106531.0,
+            "costOfRevenue": 33518.0,
+            "grossProfit": 73013.0,
+            "operatingIncome": 54742.0,
+            "netIncome": 45466.0,
+            "rd": 11826.0,
+            "sellingGeneralAdministrative": 4093.0,
+            "interestExpense": 3005.0,
+            "incomeTaxExpense": 6789.0,
+            "operatingCashFlow": 47239.0,
+            "capex": 1958.0,
+            "repurchases": 8450.0,
+            "dividends": 12390.0,
+            "shareBasedCompensation": 8328.0,
+            "depreciationAmortization": 669.0,
+            "acquisitions": 435.0,
+            "freeCashFlow": 45281.0
+          },
+          "derivedMetrics": [
+            "capex",
+            "costOfRevenue",
+            "depreciationAmortization",
+            "dividends",
+            "freeCashFlow",
+            "grossProfit",
+            "incomeTaxExpense",
+            "interestExpense",
+            "netIncome",
+            "operatingCashFlow",
+            "operatingIncome",
+            "rd",
+            "repurchases",
+            "revenue",
+            "sellingGeneralAdministrative",
+            "shareBasedCompensation",
+            "totalDebt"
+          ],
+          "source": {
+            "form": "10-K",
+            "filed": "2026-12-16",
+            "firstFiled": "2026-12-16",
+            "accession": "0001730168-26-000094",
+            "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/"
+          }
         }
       ],
       "restatements": [],
       "restatementWindow": [
-        {
-          "label": "Q4 FY23",
-          "periodEnd": "2023-10-29"
-        },
         {
           "label": "Q1 FY24",
           "periodEnd": "2024-02-04"
@@ -5255,6 +5275,10 @@
         {
           "label": "Q3 FY26",
           "periodEnd": "2026-08-02"
+        },
+        {
+          "label": "Q4 FY26",
+          "periodEnd": "2026-11-01"
         }
       ]
     },

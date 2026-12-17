@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-16T19:56:16.470717+00:00",
+  "generatedAt": "2026-12-17T16:39:07.846868+00:00",
   "methodology": "Official public sources only. Management signals are short source excerpts, not AI-generated causal conclusions. Internal plans, consensus and stock prices remain unavailable.",
   "macro": {
     "treasury": {
       "status": "connected",
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "threeMonth": "4.39",
-      "twoYear": "4.67",
-      "tenYear": "4.84",
-      "thirtyYear": "5.24",
+      "twoYear": "4.71",
+      "tenYear": "4.90",
+      "thirtyYear": "5.30",
       "unit": "%",
       "source": "U.S. Treasury",
       "sourceUrl": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2026"
@@ -29,12 +29,12 @@
     },
     "fx": {
       "status": "connected",
-      "asOf": "2026-12-16",
+      "asOf": "2026-12-17",
       "ratesPerEuro": {
-        "CNY": 7.1843,
-        "GBP": 0.83885,
-        "JPY": 173.42,
-        "USD": 1.0704
+        "CNY": 7.1818,
+        "GBP": 0.83848,
+        "JPY": 172.65,
+        "USD": 1.0711
       },
       "source": "European Central Bank",
       "sourceUrl": "https://data-api.ecb.europa.eu/service/data/EXR/D.USD+GBP+JPY+CNY.EUR.SP00.A?format=csvdata&lastNObservations=1"
@@ -1620,6 +1620,12 @@
       "submissionsUrl": "https://data.sec.gov/submissions/CIK0001730168.json",
       "recentFilings": [
         {
+          "form": "10-K",
+          "filed": "2026-12-16",
+          "description": "10-K",
+          "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm"
+        },
+        {
           "form": "8-K",
           "filed": "2026-12-09",
           "description": "8-K",
@@ -1660,12 +1666,6 @@
           "filed": "2026-06-11",
           "description": "8-K",
           "url": "https://www.sec.gov/Archives/edgar/data/1730168/000119312526266777/d152717d8k.htm"
-        },
-        {
-          "form": "10-Q",
-          "filed": "2026-06-09",
-          "description": "10-Q",
-          "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000054/avgo-20260503.htm"
         }
       ],
       "documents": [
@@ -1676,10 +1676,10 @@
           "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm"
         },
         {
-          "title": "Latest 10-Q narrative",
+          "title": "Latest 10-K narrative",
           "sourceType": "SEC filing narrative",
-          "filed": "2026-09-10",
-          "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000080/avgo-20260802.htm"
+          "filed": "2026-12-16",
+          "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm"
         }
       ],
       "managementSignals": [
@@ -1725,11 +1725,11 @@
         },
         {
           "category": "Workforce",
-          "text": "Shared expenses are primarily allocated based on revenue and headcount.",
-          "sourceTitle": "Latest 10-Q narrative",
+          "text": "Our continued success depends on our ability to attract, motivate and retain our workforce in a highly competitive labor market.",
+          "sourceTitle": "Latest 10-K narrative",
           "sourceType": "SEC filing narrative",
-          "filed": "2026-09-10",
-          "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000080/avgo-20260802.htm"
+          "filed": "2026-12-16",
+          "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm"
         }
       ],
       "guidance": {
@@ -1739,83 +1739,83 @@
         "sourceTitle": "Earnings release exhibit"
       },
       "annualReport": {
-        "title": "FY2025 annual report",
+        "title": "FY2026 annual report",
         "sourceType": "SEC 10-K annual report",
-        "fiscalYear": "2025",
-        "filed": "2025-12-18",
-        "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016825000121/avgo-20251102.htm",
+        "fiscalYear": "2026",
+        "filed": "2026-12-16",
+        "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm",
         "evidence": [
           {
             "area": "Business and segments",
-            "text": "In order to remain competitive, we have made, and expect to continue to make, significant investments in research and development, expand our business strategy or adopt new business models.",
-            "sourceTitle": "FY2025 annual report",
+            "text": "The introduction of new solutions, the expansion of our business model or other actions that we may take may subject us to additional legal requirements or government scrutiny.",
+            "sourceTitle": "FY2026 annual report",
             "sourceType": "SEC 10-K annual report",
-            "fiscalYear": "2025",
-            "filed": "2025-12-18",
-            "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016825000121/avgo-20251102.htm"
+            "fiscalYear": "2026",
+            "filed": "2026-12-16",
+            "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm"
           },
           {
             "area": "Revenue and demand",
-            "text": "The principal category we use to disaggregate revenues is the nature of our products and subscriptions and services, as presented in our consolidated statements of operations.",
-            "sourceTitle": "FY2025 annual report",
+            "text": "The principal category we use to disaggregate revenue is the nature of our products and subscriptions and services, as presented in our consolidated statements of operations.",
+            "sourceTitle": "FY2026 annual report",
             "sourceType": "SEC 10-K annual report",
-            "fiscalYear": "2025",
-            "filed": "2025-12-18",
-            "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016825000121/avgo-20251102.htm"
+            "fiscalYear": "2026",
+            "filed": "2026-12-16",
+            "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm"
           },
           {
             "area": "Strategy and investment",
-            "text": "We seek to achieve this through extensive internal research and development, as well as strategic acquisitions of businesses and technologies, to ensure our products retain their technology market leadership.",
-            "sourceTitle": "FY2025 annual report",
+            "text": "Additionally, we incur capital expenditures and research and development expenses to support our product development and production.",
+            "sourceTitle": "FY2026 annual report",
             "sourceType": "SEC 10-K annual report",
-            "fiscalYear": "2025",
-            "filed": "2025-12-18",
-            "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016825000121/avgo-20251102.htm"
+            "fiscalYear": "2026",
+            "filed": "2026-12-16",
+            "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm"
           },
           {
             "area": "Liquidity and capital",
-            "text": "Our short-term and long-term liquidity requirements primarily arise from: (i) working capital requirements, (ii) research and development and capital expenditure needs, (iii) cash dividend payments (if and when declared by our Board\u2026",
-            "sourceTitle": "FY2025 annual report",
+            "text": "We believe that our cash and cash equivalents on hand, cash flows from operations and our revolving credit facility will provide sufficient liquidity to operate our business and fund our current obligations\u2026",
+            "sourceTitle": "FY2026 annual report",
             "sourceType": "SEC 10-K annual report",
-            "fiscalYear": "2025",
-            "filed": "2025-12-18",
-            "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016825000121/avgo-20251102.htm"
+            "fiscalYear": "2026",
+            "filed": "2026-12-16",
+            "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm"
           },
           {
             "area": "Workforce",
-            "text": "As of November 2, 2025, we had approximately 33,000 employees worldwide, with approximately 57% in research and development roles.",
-            "sourceTitle": "FY2025 annual report",
+            "text": "As of November 1, 2026, we had approximately 31,000 employees worldwide, with approximately 58% in research and development roles.",
+            "sourceTitle": "FY2026 annual report",
             "sourceType": "SEC 10-K annual report",
-            "fiscalYear": "2025",
-            "filed": "2025-12-18",
-            "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016825000121/avgo-20251102.htm"
+            "fiscalYear": "2026",
+            "filed": "2026-12-16",
+            "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm"
           },
           {
             "area": "Risk and supply",
-            "text": "We continuously manage product availability and costs in our supply chain to mitigate the direct and indirect impact of tariffs and other macroeconomic impacts.",
-            "sourceTitle": "FY2025 annual report",
+            "text": "We are subject to risks and exposures from evolving macroeconomic conditions, including uncertainty and volatility in financial markets, geopolitical events, supply chain constraints, efforts of governments to stimulate or stabilize the economy\u2026",
+            "sourceTitle": "FY2026 annual report",
             "sourceType": "SEC 10-K annual report",
-            "fiscalYear": "2025",
-            "filed": "2025-12-18",
-            "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016825000121/avgo-20251102.htm"
+            "fiscalYear": "2026",
+            "filed": "2026-12-16",
+            "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm"
           },
           {
             "area": "Market and FX",
             "text": "We use derivative financial instruments to manage exposure to foreign exchange risk and interest rate risk.",
-            "sourceTitle": "FY2025 annual report",
+            "sourceTitle": "FY2026 annual report",
             "sourceType": "SEC 10-K annual report",
-            "fiscalYear": "2025",
-            "filed": "2025-12-18",
-            "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016825000121/avgo-20251102.htm"
+            "fiscalYear": "2026",
+            "filed": "2026-12-16",
+            "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm"
           },
           {
             "area": "Legal and regulatory",
             "text": "The results of litigation, regulatory investigations or tax disputes are inherently uncertain, and material adverse outcomes are possible.",
-            "sourceTitle": "FY2025 annual report",
+            "sourceTitle": "FY2026 annual report",
             "sourceType": "SEC 10-K annual report",
-            "fiscalYear": "2025",
-            "filed": "2025-12-18",
-            "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016825000121/avgo-20251102.htm"
+            "fiscalYear": "2026",
+            "filed": "2026-12-16",
+            "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm"
           }
         ]
       },
