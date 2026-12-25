@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-24T17:18:29.575443+00:00",
+  "generatedAt": "2026-12-25T17:15:14.048489+00:00",
   "methodology": "Official public sources only. Management signals are short source excerpts, not AI-generated causal conclusions. Internal plans, consensus and stock prices remain unavailable.",
   "macro": {
     "treasury": {
       "status": "connected",
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "threeMonth": "4.46",
-      "twoYear": "4.86",
-      "tenYear": "5.03",
-      "thirtyYear": "5.42",
+      "twoYear": "4.85",
+      "tenYear": "5.04",
+      "thirtyYear": "5.43",
       "unit": "%",
       "source": "U.S. Treasury",
       "sourceUrl": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2026"
