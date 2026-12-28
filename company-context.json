@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-27T16:58:49.869538+00:00",
+  "generatedAt": "2026-12-28T20:51:18.616586+00:00",
   "methodology": "Official public sources only. Management signals are short source excerpts, not AI-generated causal conclusions. Internal plans, consensus and stock prices remain unavailable.",
   "macro": {
     "treasury": {
       "status": "connected",
-      "date": "2026-12-24",
-      "threeMonth": "4.46",
+      "date": "2026-12-28",
+      "threeMonth": "4.50",
       "twoYear": "4.85",
       "tenYear": "5.04",
-      "thirtyYear": "5.43",
+      "thirtyYear": "5.44",
       "unit": "%",
       "source": "U.S. Treasury",
       "sourceUrl": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2026"
@@ -29,12 +29,12 @@
     },
     "fx": {
       "status": "connected",
-      "asOf": "2026-12-24",
+      "asOf": "2026-12-28",
       "ratesPerEuro": {
-        "CNY": 7.1433,
-        "GBP": 0.83718,
-        "JPY": 173.21,
-        "USD": 1.0695
+        "CNY": 7.1355,
+        "GBP": 0.83538,
+        "JPY": 173.58,
+        "USD": 1.0677
       },
       "source": "European Central Bank",
       "sourceUrl": "https://data-api.ecb.europa.eu/service/data/EXR/D.USD+GBP+JPY+CNY.EUR.SP00.A?format=csvdata&lastNObservations=1"
