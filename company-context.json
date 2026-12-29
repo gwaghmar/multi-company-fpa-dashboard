@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T20:51:18.616586+00:00",
+  "generatedAt": "2026-12-29T18:06:39.435195+00:00",
   "methodology": "Official public sources only. Management signals are short source excerpts, not AI-generated causal conclusions. Internal plans, consensus and stock prices remain unavailable.",
   "macro": {
     "treasury": {
@@ -29,12 +29,12 @@
     },
     "fx": {
       "status": "connected",
-      "asOf": "2026-12-28",
+      "asOf": "2026-12-29",
       "ratesPerEuro": {
-        "CNY": 7.1355,
-        "GBP": 0.83538,
-        "JPY": 173.58,
-        "USD": 1.0677
+        "CNY": 7.1143,
+        "GBP": 0.83415,
+        "JPY": 173.57,
+        "USD": 1.0662
       },
       "source": "European Central Bank",
       "sourceUrl": "https://data-api.ecb.europa.eu/service/data/EXR/D.USD+GBP+JPY+CNY.EUR.SP00.A?format=csvdata&lastNObservations=1"
@@ -253,6 +253,12 @@
       "recentFilings": [
         {
           "form": "8-K",
+          "filed": "2026-12-29",
+          "description": "8-K",
+          "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm"
+        },
+        {
+          "form": "8-K",
           "filed": "2026-11-24",
           "description": "8-K",
           "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526475973/d91615d8k.htm"
@@ -292,12 +298,6 @@
           "filed": "2026-07-22",
           "description": "8-K",
           "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000066/goog-20260722.htm"
-        },
-        {
-          "form": "8-K",
-          "filed": "2026-06-11",
-          "description": "8-K",
-          "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526267578/d57679d8k.htm"
         }
       ],
       "documents": [
